@@ -1,6 +1,0 @@
-import {
-  "TerryFFF-jenius/moonarpa" @arpa,
-  "moonbitlang/core/env",
-}
-
-pkgtype(kind: "executable")
